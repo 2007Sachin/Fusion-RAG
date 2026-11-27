@@ -1,7 +1,13 @@
 import os
 
+try:
+    from dotenv import load_dotenv
+    load_dotenv()
+except ImportError:
+    pass
+
 # Groq API Configuration
-GROQ_API_KEY = "Your API Key"  
+GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")  # set in your shell or a local .env, never in this file
 MODEL_NAME = "llama3-8b-8192"
 
 # Embedding Model

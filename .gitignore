@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+temp.pdf
+
+# Local environment files (never commit secrets)
+.env
+.env.*
+!.env.example
